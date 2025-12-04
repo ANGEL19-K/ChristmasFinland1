@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas in Finland | Traditions & Customs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+    
+    <!-- Lightbox -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+    
+    <!-- Navigation Dots -->
+    <div class="nav-dots" id="navDots">
+        <div class="dot active" data-index="0"></div>
+        <div class="dot" data-index="1"></div>
+        <div class="dot" data-index="2"></div>
+        <div class="dot" data-index="3"></div>
+        <div class="dot" data-index="4"></div>
+        <div class="dot" data-index="5"></div>
+    </div>
+    
+    <!-- Navigation Buttons -->
+    <button class="nav-btn prev-btn" id="prevBtn">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="nav-btn next-btn" id="nextBtn">
+        <i class="fas fa-chevron-right"></i>
+    </button>
+    
+    <!-- Slides Container -->
+    <div class="slides-container" id="slidesContainer">
+        <!-- Slide 1: Home -->
+        <section class="slide active" id="slide1">
+            <div class="slide-content">
+                <div class="logo">🎄</div>
+                <h1>Christmas in Finland</h1>
+                <p class="subtitle">A brief guide to Finnish Christmas traditions presented by Sibelly and Angel</p>
+                
+                <div class="index-grid">
+                    <div class="index-card" data-target="1">
+                        <i class="fas fa-star"></i>
+                        <h3>What is Celebrated?</h3>
+                    </div>
+                    <div class="index-card" data-target="2">
+                        <i class="fas fa-snowflake"></i>
+                        <h3>Activities & Traditions</h3>
+                    </div>
+                    <div class="index-card" data-target="3">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Traditional Food</h3>
+                    </div>
+                    <div class="index-card" data-target="4">
+                        <i class="fas fa-language"></i>
+                        <h3>Words & Greetings</h3>
+                    </div>
+                    <div class="index-card" data-target="5">
+                        <i class="fas fa-images"></i>
+                        <h3>Gallery</h3>
+                    </div>
+                    <div class="index-card" data-target="0">
+                        <i class="fas fa-home"></i>
+                        <h3>Home</h3>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- Slide 2: What is Celebrated -->
+        <section class="slide" id="slide2">
+            <div class="slide-content">
+                <h2>What is Celebrated?</h2>
+                <div class="content-card">
+                    <div class="icon-large">🎅</div>
+                    <h3>Joulupukki</h3>
+                    <p>In Finland, Santa is called <strong>Joulupukki</strong> (Christmas Goat). He lives in Lapland's Korvatunturi and receives letters from worldwide.</p>
+                    <p>Joulupukki delivers gifts on Christmas Eve, leaving them under the tree if he can't visit personally.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 3: Activities & Traditions -->
+        <section class="slide" id="slide3">
+            <div class="slide-content">
+                <h2>Activities & Traditions</h2>
+                <div class="traditions-grid">
+                    <div class="tradition-card">
+                        <i class="fas fa-home"></i>
+                        <h4>Home Preparation</h4>
+                        <p>Houses are cleaned for Christmas Eve, Day, and Boxing Day.</p>
+                    </div>
+                    <div class="tradition-card">
+                        <i class="fas fa-tree"></i>
+                        <h4>Tree Bargaining</h4>
+                        <p>Christmas trees are bought at local markets, with price bargaining expected.</p>
+                    </div>
+                    <div class="tradition-card">
+                        <i class="fas fa-peace"></i>
+                        <h4>Christmas Peace</h4>
+                        <p>Broadcast at noon from Turku on radio and TV.</p>
+                    </div>
+                    <div class="tradition-card">
+                        <i class="fas fa-candle"></i>
+                        <h4>Cemetery Visits</h4>
+                        <p>Families visit graves with candles in lanterns as darkness falls early.</p>
+                    </div>
+                    <div class="tradition-card">
+                        <i class="fas fa-bath"></i>
+                        <h4>Christmas Sauna</h4>
+                        <p>Many enjoy a traditional sauna on Christmas Eve.</p>
+                    </div>
+                    <div class="tradition-card">
+                        <i class="fas fa-gifts"></i>
+                        <h4>Gift Opening</h4>
+                        <p>Joulupukki visits homes, asks if children behaved, and distributes gifts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 4: Traditional Food -->
+        <section class="slide" id="slide4">
+            <div class="slide-content">
+                <h2>Traditional Food</h2>
+                <div class="food-list">
+                    <div class="food-item">
+                        <div class="food-icon">🥣</div>
+                        <div class="food-info">
+                            <h4>Rice Porridge</h4>
+                            <p>Eaten for breakfast on Christmas Eve with plum juice.</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-icon">🐖</div>
+                        <div class="food-info">
+                            <h4>Leg of Pork</h4>
+                            <p>Main dish served with mashed potatoes and swede casserole.</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-icon">🐟</div>
+                        <div class="food-info">
+                            <h4>Cured Salmon</h4>
+                            <p>Popular fish dish, sometimes replacing traditional lutefish.</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-icon">🍮</div>
+                        <div class="food-info">
+                            <h4>Rice Pudding</h4>
+                            <p>Dessert with hidden almond - finder gets luck for next year.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 5: Words & Greetings -->
+        <section class="slide" id="slide5">
+            <div class="slide-content">
+                <h2>Words & Greetings</h2>
+                <div class="greetings-container">
+                    <div class="greeting-card">
+                        <div class="finnish-text">Hyvää joulua</div>
+                        <div class="translation">Merry Christmas</div>
+                    </div>
+                    <div class="greeting-card">
+                        <div class="finnish-text">Joulupukki</div>
+                        <div class="translation">Santa Claus</div>
+                    </div>
+                    <div class="greeting-card">
+                        <div class="finnish-text">Jouluaatto</div>
+                        <div class="translation">Christmas Eve</div>
+                    </div>
+                    <div class="greeting-card">
+                        <div class="finnish-text">Joulupäivä</div>
+                        <div class="translation">Christmas Day</div>
+                    </div>
+                    <div class="greeting-card">
+                        <div class="finnish-text">Joulurauha</div>
+                        <div class="translation">Christmas Peace</div>
+                    </div>
+                    <div class="greeting-card">
+                        <div class="finnish-text">Tonttu</div>
+                        <div class="translation">Christmas Gnome/Elf</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 6: Gallery -->
+        <section class="slide" id="slide6">
+            <div class="slide-content">
+                <h2>Gallery</h2>
+                <p class="gallery-subtitle">Visual highlights of Finnish Christmas</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="https://i.pinimg.com/originals/1c/13/a7/1c13a75115a4a24290f3a8c34aff5a5a.jpg" alt="Cozy Finnish Christmas Home">
+                        </div>
+                        <p>Cozy Homes</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/09/ae/b0/04.jpg" alt="Reindeer in Lapland">
+                        </div>
+                        <p>Reindeer</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="https://asmmgz.es/wp-content/uploads/2023/12/turku-navidad-finlandia-asm-magazine-asmmagazine-asmmgz-asm-mgz-asm-mag-revista-lifestyle-lifestylemag.jpg" alt="Snowy Finnish Landscape">
+                        </div>
+                        <p>Snowy Landscapes</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image">
+                            <img src="https://navidad.es/wp-content/uploads/2016/11/como-es-la-navidad-en-finlandia-7.jpg" alt="Christmas Tree in Finland">
+                        </div>
+                        <p>Christmas Trees</p>
+                    </div>
+                </div>
+                
+                <div class="summary">
+                    <h3>Quick Summary</h3>
+                    <ul>
+                        <li>Santa is called <strong>Joulupukki</strong> (Christmas Goat)</li>
+                        <li>Christmas Eve is the most important day</li>
+                        <li>Families visit cemeteries with candles</li>
+                        <li>Traditional meal includes pork, salmon, and rice pudding</li>
+                        <li>Finnish greeting: <strong>"Hyvää joulua"</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
